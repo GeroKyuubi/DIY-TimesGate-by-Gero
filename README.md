@@ -78,6 +78,8 @@ https://pcbway.com/g/4Aojj9
 
 <img width="882" height="416" alt="image" src="https://github.com/user-attachments/assets/cda30638-01e3-4fb3-86df-1994f95a27f4" />
 
+<img width="1280" height="961" alt="photo_2026-12-06_08-58-37 (2)" src="https://github.com/user-attachments/assets/dc9f5874-b439-4b1a-96a4-c36160c21b8f" />
+
 
 # YouTube
 https://youtu.be/GzR63EFKAmk
