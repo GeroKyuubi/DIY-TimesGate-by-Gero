@@ -86,9 +86,12 @@ https://youtu.be/GzR63EFKAmk
 
 https://youtu.be/NMMNuCBsxi4
 
+https://www.youtube.com/watch?v=tZPYGTmLObg
+
 # STL
 https://makerworld.com/en/models/3343331-esp32-s3-and-tft-1-69-st7789#profileId-3798803
 https://makerworld.com/en/models/3434748-diy-timesgate#profileId-3916315
+https://makerworld.com/en/models/3772648-stand-for-pcb
 
 
 
